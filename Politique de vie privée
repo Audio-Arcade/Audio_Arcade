@@ -1,165 +1,110 @@
-Politique de Vie Privée – Audio_Arcade
+Politique de vie privée – Audio_Arcade
 Date d'entrée en vigueur : 24/11/2024
 
-Date de modification : 09/07/2026
+Dernière modification : 27/12/2026
 
-La confidentialité et la maîtrise de vos données restent une priorité. Depuis l'introduction de la fonctionnalité ArcadeShare (diffusion/casting en temps réel), certaines données techniques transitent désormais par un serveur relais pour permettre la synchronisation entre appareils. Cette politique a été mise à jour pour refléter précisément ce fonctionnement.
+Audio_Arcade est un lecteur de musique (Windows, Android). Cette politique explique quelles données l'application traite, pourquoi et combien de temps elles sont conservées. Le fonctionnement détaillé du serveur relais d'ArcadeShare est décrit dans la politique de vie privée du SDK Arcade Share, qui s'applique aussi à Audio_Arcade.
 
-1. Collecte de données personnelles
-Audio_Arcade ne collecte aucune donnée personnelle identifiante (nom, adresse, e-mail, historique d'écoute permanent, etc.).
+En bref
+Pas de compte, pas de publicité, pas de cookie, pas d'outil d'analyse ni de suivi dans l'application.
+En lecture locale, tes fichiers, playlists et fichiers .aarcade restent sur ton appareil.
+Deux fonctions envoient des données hors de l'appareil : ArcadeShare (facultatif, activé par une action explicite de ta part) et Télécharger une musique (YouTube).
+Avec ArcadeShare, le fichier audio du morceau partagé est envoyé temporairement au serveur relais, puis supprimé.
+Aucune donnée n'est vendue, ni utilisée pour de la publicité, des statistiques d'audience ou du profilage.
 
-En usage normal (lecture locale), les fichiers audio et playlists sont traités exclusivement en local sur votre appareil.
 
-Lorsque vous activez volontairement la fonctionnalité ArcadeShare, certaines métadonnées techniques liées à la lecture en cours sont transmises temporairement à un serveur relais — voir Section 12 bis pour le détail exact.
 
-2. Utilisation des données
-En dehors d'ArcadeShare, aucun traitement ni exploitation de données n'est effectué par Audio_Arcade.
+1. Responsable du traitement
+Dimitri De Bruin (La_TNT), développeur indépendant et éditeur d'Audio_Arcade. 
 
-Pour ArcadeShare, les données transmises servent exclusivement à synchroniser l'affichage et la lecture entre les appareils participant à une même session de partage. Elles ne sont ni analysées, ni exploitées à d'autres fins (profilage, statistiques, publicité).
+Contact : audio.arcade.app@gmail.com .
 
-3. Cookies et technologies similaires
-Audio_Arcade n'utilise aucun cookie, traceur, SDK d'analyse ou technologie de suivi publicitaire.
+2. Lecture locale
+En usage normal, tes fichiers audio, tes playlists et tes fichiers .aarcade sont traités uniquement sur ton appareil. Les titres lus, les durées, les chemins d'accès et l'historique d'écoute ne sont ni collectés, ni transmis, ni conservés par l'éditeur.
 
-4. Partage des données avec des tiers
-Aucune donnée personnelle identifiante n'est partagée avec des tiers.
+3. ArcadeShare : données envoyées au serveur relais
+ArcadeShare diffuse ta lecture vers d'autres appareils via un serveur relais hébergé et opéré par l'éditeur. Il ne s'active jamais automatiquement. Quand tu l'utilises, le serveur reçoit :
 
-Dans le cadre d'ArcadeShare, les métadonnées de lecture (titre, cover, position) sont partagées uniquement avec le(s) autre(s) appareil(s) participant à la même session de partage, via le serveur relais de l'éditeur. Aucune donnée n'est vendue, cédée ou transmise à des tiers commerciaux.
+l'identifiant de l'application et la version du SDK, pour vérifier que l'application est autorisée ;
+ton pseudo (hôte ou invité) ;
+un identifiant technique de l'appareil, pour rattacher les rooms à l'appareil de l'hôte, limiter leur nombre et permettre à l'hôte de les retrouver et de les supprimer. Il n'est pas lié à ton identité civile, mais il identifie ton appareil : nous le traitons donc comme une donnée personnelle ;
+le code de la room ;
+l'état de lecture : titre, artiste, pochette, durée, position et morceau suivant ;
+le fichier audio du morceau en cours, relayé temporairement pour que les invités puissent l'écouter ;
+ton adresse IP, que le serveur voit lors de toute connexion.
+Ce qui n'est jamais envoyé : le contenu de tes playlists, tes autres fichiers, ton historique d'écoute, tes contacts, ta localisation, ton micro, ton identité civile.
 
-5. Sécurité des données
-Audio_Arcade ne stocke aucune donnée personnelle de manière durable sur des serveurs distants.
+4. ArcadeShare : durées de conservation
+Code de la room, pseudo de l'hôte, date de création, identifiant technique de l'appareil de l'hôte : conservés tant que la room existe, c'est-à-dire jusqu'à sa suppression par l'hôte ou jusqu'au bannissement de l'hôte. En cas de bannissement, l'identifiant de l'appareil concerné est conservé tant que le bannissement est actif.
+Dernier état de lecture (titre, artiste, pochette, durée, position, morceau suivant) : conservé avec la room, remplacé à chaque mise à jour, supprimé avec la room.
+Fichier audio relayé : supprimé à la fin du morceau ou quand un nouveau morceau est envoyé. Si l'hôte se déconnecte, il est supprimé au bout de 5 minutes environ s'il ne revient pas. Un nettoyage automatique supprime aussi les fichiers restants à chaque redémarrage du serveur et toutes les heures (au plus 3 heures environ pour un fichier orphelin).
+Pseudo des invités : gardé en mémoire uniquement, effacé au départ de l'invité. Non enregistré.
+Adresse IP : gardée en mémoire au plus 1 heure, uniquement pour limiter les abus. Non enregistrée sur disque.
+Identifiant de l'application et version du SDK : vérifiés à chaque connexion, non conservés (hors compteur anti-abus ci-dessous).
+Compteur anti-abus par application : pour détecter la copie d'un identifiant d'application, le serveur compte, pour chaque application et pour la journée en cours, le nombre d'appareils et d'adresses IP distincts. Les valeurs sont transformées par une empreinte cryptographique dont la clé est générée au démarrage du serveur et n'est jamais enregistrée : elles ne sont pas réversibles, ne sont gardées qu'en mémoire (jamais sur disque) et sont effacées au plus tard le lendemain ou au redémarrage du serveur. Elles ne servent ni à identifier une personne, ni au profilage. Si un seuil inhabituel est dépassé, l'éditeur reçoit une alerte interne contenant uniquement le nom de l'application et le nombre d'appareils.
+Journaux techniques : le serveur tient des journaux de fonctionnement (démarrage, erreurs, création et suppression de rooms). Ils ne contiennent ni contenu musical, ni noms de fichiers, ni adresses IP. Leur taille est limitée et ils sont renouvelés automatiquement.
 
-Le serveur relais utilisé par ArcadeShare traite les métadonnées de lecture uniquement de façon temporaire (voir Section 12 bis). En dehors de cette fonctionnalité, aucune donnée n'est stockée côté serveur.
+5. Qui peut accéder à ces données
+Les personnes qui connaissent le code d'une room peuvent la rejoindre et recevoir l'état de lecture et le morceau en cours. L'hôte décide à qui il communique son code.
+Un invité voit si l'application de l'hôte est certifiée ou non ; il ne reçoit aucune autre information sur cette application.
+L'éditeur peut accéder aux données du serveur pour l'exploiter, le sécuriser et traiter les abus.
+Cloudflare, qui relaie le trafic, voit les adresses IP et les données en transit, en tant qu'intermédiaire technique.
 
-6. Propriété et responsabilité des fichiers utilisateurs
-Les fichiers audio, playlists et fichiers de playlist (y compris les fichiers .aarcade) utilisés dans Audio_Arcade :
+6. Télécharger une musique (YouTube)
+Quand tu colles un lien et appuies sur Récupérer, ton appareil contacte directement YouTube pour trouver le flux audio, puis télécharge le fichier depuis les serveurs de YouTube dans le dossier Musique/Audio_Arcade de ton appareil. La conversion en MP3 se fait sur ton appareil. L'éditeur ne reçoit ni le lien, ni le fichier : il n'y a aucun serveur d'Audio_Arcade dans cette opération. YouTube et Google voient ton adresse IP et ta requête, selon leur propre politique de confidentialité.
 
-appartiennent exclusivement à l'utilisateur ;
-sont gérés, stockés et partagés sous l'entière responsabilité de l'utilisateur ;
-ne sont ni créés, ni hébergés, ni diffusés durablement par Audio_Arcade — seules certaines métadonnées transitent temporairement via ArcadeShare, dans les conditions décrites en Section 12 bis.
-Si un utilisateur choisit de publier, partager ou diffuser un fichier audio ou un fichier .aarcade sur un site externe, une plateforme ou un service tiers, Audio_Arcade ne saurait être tenu responsable de cette diffusion, ni de ses conséquences (droits d'auteur, licences, infractions légales, contenus illicites, etc.).
+Tu ne dois télécharger que des contenus que tu as le droit de copier, et dans le respect des conditions d'utilisation de YouTube.
 
-L'utilisateur est seul responsable du respect des lois et droits applicables aux contenus qu'il possède ou partage, y compris les visuels de pochette (cover art) transmis via ArcadeShare.
+7. Connexion Internet
+L'application fonctionne entièrement hors ligne pour la lecture locale. Internet est utilisé uniquement pour : vérifier les mises à jour, utiliser ArcadeShare et télécharger depuis YouTube.
 
-7. Localisation des fichiers audio
-Les fichiers audio lus par Audio_Arcade restent strictement sur votre appareil.
+8. Prestataires et transferts hors Union européenne
+Cloudflare : relais du trafic entre les appareils et le serveur relais.
+YouTube / Google : uniquement pour la fonction Télécharger une musique, directement depuis ton appareil.
+Odoo : hébergement du site audio-arcade.odoo.com et de ses formulaires.
+Discord et Google (messagerie) : traitement privé des signalements et réception des e-mails envoyés à l'adresse de contact.
+Certains de ces prestataires sont établis hors de l'Union européenne, notamment aux États-Unis. Les transferts éventuels sont encadrés par les garanties qu'ils prévoient (clauses contractuelles types ou cadre de protection des données UE–États-Unis). Chacun traite les données selon sa propre politique de confidentialité. Aucune donnée n'est vendue ni cédée à des tiers commerciaux.
 
-L'application :
+9. Bases légales
+Faire fonctionner ArcadeShare : l'exécution du service que tu choisis d'utiliser.
+Sécurité, limitation des abus, détection de la copie d'un identifiant d'application, vérification des applications, bannissement, traitement des signalements : l'intérêt légitime de protéger les utilisateurs, le service et l'intégrité du logiciel.
+Contact ou signalement laissé volontairement : uniquement pour te répondre.
 
-ne copie pas les fichiers audio complets ;
-ne les transfère pas ;
-ne les sauvegarde sur aucun serveur externe.
-Exception ArcadeShare : lorsque cette fonctionnalité est activée, seules des métadonnées (titre, position de lecture, image de pochette si présente dans le fichier) transitent par le serveur relais — jamais le fichier audio lui-même, ni son contenu sonore.
+10. Tes droits
+Tu disposes d'un droit d'accès, de rectification, d'effacement, d'opposition, de limitation et de portabilité pour les données qui te concernent. Écris à audio.arcade.app@gmail.com ; réponse sous un mois. Pour supprimer une room : supprime-la dans l'application, ou écris-nous en indiquant son code. Les données associées sont alors supprimées du serveur.
 
-8. Absence de connexion Internet obligatoire
-Audio_Arcade fonctionne entièrement hors ligne pour la lecture audio locale.
+11. Sécurité
+Les échanges avec le serveur relais sont chiffrés (HTTPS et WSS).
+Chaque application doit être autorisée par un identifiant d'application, que l'éditeur peut révoquer à tout moment.
+Des limites de débit protègent le service contre les abus, notamment contre les essais répétés de codes de room.
+Le serveur est auto-hébergé et l'accès à son administration est restreint.
+Aucune mesure ne garantit une sécurité absolue. En cas de violation de données susceptible de t'affecter, l'éditeur t'informe et prévient la CNIL lorsque la loi l'exige.
 
-Une connexion Internet est facultative et peut être utilisée uniquement pour :
+12. Contrôle d'accès et bannissement
+L'accès à ArcadeShare peut être refusé à une application ou à une version du SDK non autorisée ou révoquée. En cas d'usage frauduleux ou de violation grave des conditions d'utilisation, un hôte peut être banni d'ArcadeShare ; ce bannissement s'appuie sur l'identifiant technique de l'appareil. La lecture de tes fichiers locaux n'est pas concernée.
 
-vérifier des mises à jour ;
-accéder à un support ou à une fonctionnalité future explicitement annoncée ;
-utiliser la fonctionnalité ArcadeShare (diffusion/casting de votre musique vers un autre appareil).
-Aucune écoute en ligne ni transmission du fichier audio lui-même n'est effectuée. Seules les métadonnées nécessaires à ArcadeShare transitent par Internet lorsque cette fonctionnalité est utilisée.
+13. Rapports d'erreur
+En cas de plantage, l'application peut enregistrer un rapport d'erreur sur ton appareil et te proposer de le partager. Rien n'est envoyé automatiquement : tu choisis de le partager ou non.
 
-9. Connexion Internet facultative – fonctionnalités futures
-À l'avenir, d'autres fonctionnalités optionnelles pourront utiliser Internet (ex. : vérification d'intégrité de l'application).
+14. Enfants
+Audio_Arcade ne s'adresse pas spécifiquement aux enfants et ne leur demande aucune donnée. Si tu as moins de 15 ans, demande l'accord d'un parent avant d'utiliser ArcadeShare.
 
-Ces mécanismes :
+15. Autorisations Android
+L'application peut demander : l'accès au stockage local ou aux fichiers audio (lecture, et enregistrement des téléchargements), les notifications (mini-lecteur) et l'accès réseau (mises à jour, ArcadeShare, téléchargement YouTube). Aucune autre autorisation sensible n'est demandée.
 
-ne transmettront aucun fichier audio ;
-ne collecteront aucune information personnelle identifiante ;
-serviront uniquement à garantir la sécurité, l'intégrité du logiciel, ou une fonctionnalité explicitement décrite comme ArcadeShare.
-10. Vérification d'intégrité de l'application
-Audio_Arcade pourra intégrer un mécanisme permettant de détecter si l'application a été modifiée, altérée ou piratée.
+16. Site web, contact et signalements
+Le site est hébergé par Odoo et peut utiliser des cookies techniques nécessaires à son fonctionnement (voir la politique d'Odoo) ; l'application elle-même n'utilise aucun cookie. Les informations saisies dans un formulaire de contact ou de signalement (message, application concernée, moyen de contact facultatif) servent uniquement à traiter ta demande. Les signalements arrivent dans un salon privé de l'équipe et sont conservés au plus 12 mois après la clôture de leur traitement.
 
-Ce mécanisme :
+17. Tes fichiers et ta responsabilité
+Tes fichiers audio, playlists et fichiers .aarcade t'appartiennent et restent sous ta responsabilité. L'éditeur ne les héberge pas durablement : seul le morceau en cours est relayé temporairement via ArcadeShare, dans les conditions de la section 4. Si tu publies, partages ou télécharges un contenu, tu es seul responsable du respect des droits d'auteur, des licences et des lois applicables, y compris pour les pochettes transmises. En utilisant Audio_Arcade, y compris ArcadeShare, tu reconnais avoir pris connaissance de ce fonctionnement.
 
-ne collecte aucune donnée utilisateur ;
-ne transmet ni fichiers, ni musique, ni playlists ;
-vise uniquement à protéger l'application contre les versions frauduleuses.
-En cas de violation des Conditions d'Utilisation, un bannissement de l'appareil pourra être appliqué.
+18. Applications et sites non officiels
+Audio_Arcade n'autorise aucune plateforme proposant des achats en argent réel, de la publicité payante ou des microtransactions. Toute application ou site prétendant être affilié à Audio_Arcade avec ce type de contenu est une imitation frauduleuse. Signalement : audio.arcade.app@gmail.com (avec URL ou capture d'écran). Les signalements graves sont transmis aux autorités compétentes (DGCCRF).
 
-11. Blocage en cas de bannissement
-En cas de bannissement (version modifiée, usage frauduleux, violation grave), l'application pourra être rendue totalement inutilisable, y compris hors connexion.
+19. Modifications
+Toute évolution touchant à la vie privée fera l'objet d'une mise à jour de cette politique et d'une notification visible dans l'application.
 
-Cela peut inclure :
-
-le blocage de l'interface ;
-l'impossibilité de lire des fichiers audio locaux ;
-l'impossibilité d'utiliser ArcadeShare.
-12. Données non collectées de manière durable concernant les fichiers lus
-En usage local standard, Audio_Arcade ne collecte, n'analyse et ne conserve durablement aucune information concernant :
-
-les titres lus ;
-les durées ;
-les chemins d'accès ;
-les playlists ;
-les fichiers .aarcade.
-Toutes ces informations restent strictement locales, sauf lorsque l'utilisateur active ArcadeShare, auquel cas la Section 12 bis ci-dessous s'applique.
-
-12 bis. Fonctionnement de la fonctionnalité ArcadeShare (casting en temps réel)
-ArcadeShare permet de diffuser en temps réel l'état de lecture d'un appareil vers un ou plusieurs autres appareils (casting).
-
-Architecture : cette synchronisation passe par un serveur relais central, hébergé et opéré par l'éditeur (infrastructure auto-hébergée).
-
-Données transmises au serveur relais, uniquement lorsque ArcadeShare est activement utilisé :
-
-le titre (et artiste, si disponible dans les métadonnées du fichier) ;
-l'image de pochette (cover art), transmise automatiquement si elle est intégrée au fichier audio lu ;
-la position/progression de lecture ;
-un identifiant technique de session/appareil (non lié à une identité civile, utilisé uniquement pour router les données vers les bons appareils participants).
-Durée de conservation : ces données ne sont conservées sur le serveur relais que le temps de la lecture du morceau concerné. Elles ne sont pas archivées, journalisées durablement, ni réutilisées après la fin de la session de partage.
-
-Ce qui n'est jamais transmis : le fichier audio lui-même (aucun flux ni contenu sonore n'est envoyé au serveur), les autres fichiers ou playlists non actifs, ou toute information d'identité personnelle.
-
-Finalité exclusive : permettre l'affichage synchronisé (titre, cover, progression) sur les appareils participant à la session de partage. Aucune exploitation statistique, publicitaire ou de profilage n'est effectuée sur ces données.
-
-ArcadeShare est une fonctionnalité optionnelle ; elle ne s'active pas automatiquement et nécessite une action explicite de l'utilisateur.
-
-13. Aucune analyse ou suivi comportemental
-Aucun système d'analyse (Google Analytics, Firebase, équivalent) n'est intégré.
-
-Aucun suivi de comportement, même anonymisé, n'est effectué, y compris via ArcadeShare — les données de cette fonctionnalité servent uniquement au routage temps réel décrit en Section 12 bis.
-
-14. Applications et sites non officiels
-Audio_Arcade n'autorise aucune plateforme tierce proposant des achats à l'argent réel, publicités payantes ou microtransactions.
-
-Toute application ou site prétendant être affilié à Audio_Arcade et proposant ce type de contenu est une imitation frauduleuse.
-
-Tout signalement peut être envoyé à :
-
-📧 audio.arcade.app@gmail.com
-
-(avec URL ou capture d'écran)
-
-Les signalements graves sont transmis aux autorités compétentes (DGCCRF).
-
-15. Délégué à la protection des données
-Responsable : La_TNT – Développeur indépendant et Fondateur
-
-Contact : audio.arcade.app@gmail.com
-
-16. Droit de réclamation
-Vous pouvez déposer une réclamation auprès de la CNIL si vous estimez que vos droits ne sont pas respectés.
-
-17. Engagement de transparence
-Toute évolution impactant la vie privée fera l'objet :
-
-d'une mise à jour de cette politique ;
-d'une notification visible dans l'application.
-18. Autorisations système (Android)
-L'application peut demander :
-
-l'accès au stockage local (lecture audio) ;
-l'autorisation de notification (mini-lecteur) ;
-l'accès réseau (utilisé uniquement pour les mises à jour et ArcadeShare).
-Aucune autre permission sensible n'est demandée.
-
-19. Absence totale de publicité
-Audio_Arcade est garanti sans publicité, sans traçage et sans SDK publicitaire.
-
-20. Contact
-Pour toute question concernant cette politique ou l'exercice de vos droits :
-
-📧 audio.arcade.app@gmail.com
+20. Réclamation et contact
+Tu peux déposer une réclamation auprès de la CNIL si tu estimes que tes droits ne sont pas respectés. Pour toute question : audio.arcade.app@gmail.com.
 
 💡 En utilisant Audio_Arcade, y compris la fonctionnalité ArcadeShare, vous reconnaissez avoir pris connaissance du fonctionnement décrit ci-dessus et en être seul responsable pour les fichiers que vous ouvrez ou partagez.
