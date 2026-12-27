@@ -1,7 +1,7 @@
 Conditions d'Utilisation – Audio_Arcade
 Date d'entrée en vigueur : 24/11/2024
 
-Date de modification : 09/07/2026
+Date de modification : 27/12/2026
 
 Bienvenue sur Audio_Arcade.
 
@@ -41,24 +41,24 @@ le code source,
 les interfaces utilisateur,
 les éléments graphiques et sonores,
 les icônes, logos, emojis personnalisés,
-la marque « Audio_Arcade »,
+le nom « Audio_Arcade » et son logo,
 le format propriétaire de fichier .aarcade, sa structure, sa logique et son fonctionnement,
 le SDK ArcadeShare, son architecture, son protocole de synchronisation et son infrastructure serveur,
-sont la propriété exclusive de La_TNT et sont protégés par les lois françaises et internationales relatives au droit d'auteur et à la propriété intellectuelle.
+sont la propriété exclusive de Dimitri De Bruin (La_TNT) et sont protégés par les lois françaises et internationales relatives au droit d'auteur et à la propriété intellectuelle.
 
 Copyright © 2024–2026 Audio_Arcade. Tous droits réservés.
 
 Toute reproduction, modification, imitation, extraction ou exploitation non autorisée pourra donner lieu à des poursuites judiciaires.
 
 4 bis. Fonctionnalité ArcadeShare
-ArcadeShare est une fonctionnalité optionnelle permettant de diffuser en temps réel l'état de lecture (titre, pochette, progression) d'un appareil vers un ou plusieurs autres appareils, via un serveur relais opéré par l'éditeur.
+ArcadeShare est une fonctionnalité optionnelle permettant de diffuser en temps réel la lecture (titre, artiste, pochette, progression et fichier audio du morceau en cours) d'un appareil vers un ou plusieurs autres appareils, via un serveur relais opéré par l'éditeur.
 
 En utilisant ArcadeShare, vous reconnaissez et acceptez que :
 
 son fonctionnement nécessite une connexion Internet active ;
-certaines métadonnées de lecture transitent temporairement par le serveur relais de l'éditeur, dans les conditions décrites dans la Politique de vie privée (Section 12 bis) ;
-aucun fichier audio n'est stocké, diffusé en flux continu ou rendu accessible publiquement par ce mécanisme — seule la synchronisation de métadonnées est assurée ;
-vous restez seul responsable du contenu (titre, pochette) que vous diffusez via cette fonctionnalité, notamment au regard des droits d'auteur associés aux pochettes ou métadonnées intégrées à vos fichiers ;
+certaines données de lecture transitent par le serveur relais de l'éditeur, dans les conditions décrites dans la Politique de vie privée (sections 3 et 4) ;
+le fichier audio du morceau partagé est envoyé temporairement au serveur relais pour que les invités puissent l'écouter, puis supprimé ; il n'est pas accessible publiquement sans le code de la room ;
+vous restez seul responsable du contenu (fichier audio, titre, pochette) que vous diffusez via cette fonctionnalité, notamment au regard des droits d'auteur associés aux pochettes ou métadonnées intégrées à vos fichiers ;
 l'éditeur se réserve le droit de suspendre l'accès à ArcadeShare, en tout ou partie, notamment en cas d'usage abusif du serveur relais (surcharge, contournement, usage détourné).
 5. Licence d'utilisation
 Audio_Arcade est concédé sous une licence gratuite, personnelle, non exclusive, non transférable et révocable, uniquement pour un usage privé et non commercial.
@@ -118,7 +118,7 @@ Toute utilisation d'une version non officielle, modifiée, piratée ou altérée
 APK ou exécutables modifiés ;
 versions issues de sources non autorisées ;
 versions intégrant des modifications de code ou de fonctionnalités ;
-toute tentative d'accès non autorisé au serveur relais ArcadeShare (ex. : appels API directs hors application officielle).
+toute tentative d'accès non autorisé au serveur relais ArcadeShare (ex. : accès sans identifiant d'application valide délivré par l'éditeur).
 Des poursuites judiciaires pourront être engagées en cas de violation grave.
 
 13. Loi applicable et juridiction
@@ -132,7 +132,7 @@ Une autorisation SACEM est obligatoire. Pour la demander, utilisez https://clien
 Cette obligation s'applique également lorsque la diffusion publique est réalisée via ArcadeShare.
 
 15. Mentions légales
-Éditeur : La_TNT
+Éditeur : Dimitri De Bruin (La_TNT)
 
 Statut : Développeur indépendant et Fondateur
 
