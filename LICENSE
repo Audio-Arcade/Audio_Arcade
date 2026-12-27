@@ -1,42 +1,81 @@
-Licence d'utilisation – Audio_Arcade
+Licence d’utilisation – Audio_Arcade
+Copyright © 2024–2026 Audio_Arcade. Tous droits réservés.
 
-Copyright © 2024–2025 Audio_Arcade. Tous droits réservés.
+Dernière mise à jour : 27/12/2026
 
+Périmètre : la présente licence couvre le logiciel Audio_Arcade, le SDK Audio_Arcade (Arcade Share), le bot Discord Audio_Arcade Modération et le format de fichier .aarcade (ensemble, les « Produits »). Dans la présente licence, « l’auteur » désigne Dimitri De Bruin (La_TNT), développeur indépendant.
 
-1. Utilisation autorisée  
+1. Utilisation autorisée
+Le logiciel Audio_Arcade est mis à disposition gratuitement pour un usage personnel et non commercial uniquement.
 
-Le logiciel Audio_Arcade est mis à disposition gratuitement pour une utilisation personnelle et non commerciale uniquement. Toute autre utilisation, notamment commerciale, professionnelle ou institutionnelle, est interdite sans l'autorisation écrite préalable de l'auteur.
+Vous êtes autorisé à :
 
+Installer et utiliser l’application Audio_Arcade sur vos appareils personnels ;
+Partager l’application à titre gratuit, sans modification, sans altération et sans intégration dans un autre produit ;
+Créer et utiliser des playlists personnelles via le logiciel, y compris sous forme de fichiers de playlist .aarcade, dans le cadre strict de l’usage autorisé ;
+Utiliser le SDK Audio_Arcade (Arcade Share), tel que distribué officiellement (NuGet, JitPack, dépôts GitHub officiels), uniquement pour faire communiquer votre application avec l’écosystème Audio_Arcade / Arcade Share, sans modification du SDK ;
+Utiliser le bot Discord Audio_Arcade Modération uniquement au sein de la communauté Discord Audio_Arcade, dans le respect des règles du serveur.
+Toute autre utilisation, notamment commerciale, professionnelle, institutionnelle ou intégrée à un service tiers (hors intégration du SDK décrite ci-dessus), est interdite sans autorisation écrite préalable de l’auteur.
 
-2. Interdictions  
+2. Interdictions
+Il est strictement interdit de :
 
-Il est strictement interdit de :  
+Modifier, décompiler, désassembler ou pratiquer l’ingénierie inverse du logiciel Audio_Arcade, du SDK ou du bot ;
+Redistribuer, vendre, louer, prêter ou diffuser l’application, le SDK, le bot ou leurs composants à des fins commerciales ;
+Redistribuer le SDK sous un autre nom, ou en publier une version modifiée (fork, package alternatif sur NuGet, JitPack, Maven ou tout autre registre) ;
+Créer des applications dérivées, forks, clones ou produits similaires basés sur Audio_Arcade, le SDK ou le bot sans autorisation écrite ;
+Utiliser le SDK pour contourner, falsifier ou usurper le système de certification des applications Arcade Share, ou pour se faire passer pour une application certifiée ;
+Extraire, modifier ou réutiliser les éléments graphiques, sonores ou visuels (images, icônes, logos, interfaces, sons) dans d’autres projets ;
+Reproduire, imiter, détourner ou exploiter le format propriétaire .aarcade, sa structure interne, sa logique de fonctionnement ou son concept ;
+Créer, modifier ou diffuser des fichiers .aarcade dans un cadre commercial ou non autorisé ;
+Copier, héberger ou redéployer le bot Audio_Arcade Modération (code, commandes, systèmes de sanctions, quiz, jeux ou toute autre fonctionnalité) sur un autre serveur ou sous une autre identité ;
+Perturber le fonctionnement du bot, notamment en contournant l’AutoMod, les sanctions ou toute mesure de modération ;
+Utiliser tout ou partie des ressources du logiciel, du SDK, du bot ou du format .aarcade en dehors de l’écosystème Audio_Arcade.
+3. Propriété intellectuelle
+L’ensemble du contenu des Produits, incluant notamment :
 
-- Modifier, décompiler, désassembler ou procéder à de l’ingénierie inverse du logiciel ;  
+le nom « Audio_Arcade » et son logo,
+le code source (logiciel, SDK et bot),
+les interfaces utilisateur,
+les éléments graphiques et sonores,
+le design,
+ainsi que le format de fichier propriétaire .aarcade et sa logique de fonctionnement,
+est la propriété exclusive de Dimitri De Bruin (La_TNT) et est protégé par les lois françaises et internationales relatives au droit d’auteur et à la propriété intellectuelle.
 
-- Redistribuer, vendre, louer, prêter ou diffuser le logiciel, en tout ou en partie ;  
+Toute reproduction, modification, exploitation ou diffusion non autorisée constitue une violation des droits d’auteur.
 
-- Extraire, modifier ou réutiliser les éléments graphiques (images, icônes, logos, visuels) inclus dans l’application ;  
+3 bis. Salons créés via le SDK
+Tout salon créé au moyen du SDK Audio_Arcade (Arcade Share), y compris depuis une application extérieure à Audio_Arcade, ainsi que sa structure (organisation, paramètres, données de fonctionnement), est et demeure la propriété exclusive de Dimitri De Bruin (La_TNT).
 
-- Utiliser les ressources du logiciel dans d'autres projets sans autorisation expresse.
+Aucun droit de propriété sur ces salons ou sur leur structure n’est transféré au développeur ou à l’utilisateur qui les a créés.
 
-3. Droits d’auteur  
+Dimitri De Bruin (La_TNT) se réserve le droit de modifier, suspendre ou supprimer à tout moment, sans préavis ni indemnité, tout salon créé via le SDK, notamment en cas d’usage inapproprié, abusif, illégal, contraire à la présente licence ou portant atteinte à l’écosystème Audio_Arcade. L’auteur décline toute responsabilité quant à la perte de données ou de contenus résultant d’une telle suppression.
 
-Tous les éléments du logiciel, y compris le code source, les interfaces utilisateur, les images et les sons, sont protégés par les lois françaises et internationales relatives aux droits d’auteur. Toute violation pourra donner lieu à des poursuites judiciaires.
+4. Clause de non-responsabilité
+Le logiciel Audio_Arcade, le SDK, le bot et les fichiers .aarcade sont fournis « en l’état », sans aucune garantie, expresse ou implicite.
 
-4. Clause de non-responsabilité  
+L’auteur décline toute responsabilité en cas de :
 
-Ce logiciel est fourni "en l'état", sans aucune garantie d’aucune sorte, explicite ou implicite. L’auteur décline toute responsabilité en cas de dommages directs, indirects, accessoires ou consécutifs liés à l’utilisation du logiciel.
+bug, dysfonctionnement ou incompatibilité ;
+perte de données ou de fichiers ;
+indisponibilité, interruption ou modification du SDK, de ses versions ou du bot, y compris les erreurs de modération, sanctions ou suppressions de messages appliquées automatiquement par le bot ;
+dommages directs ou indirects résultant de l’utilisation du logiciel, du SDK, du bot ou des playlists associées.
+5. Bot Discord et données
+Le bot Audio_Arcade Modération fonctionne conformément aux conditions d’utilisation et aux politiques de Discord. Dans le cadre de la modération, il peut enregistrer des données liées aux sanctions (avertissements, mutes, bannissements). Ces données sont traitées conformément à la politique de confidentialité : https://audio-arcade.odoo.com/privacy.
 
-5. Contact  
+6. Violations et poursuites
+Toute utilisation non autorisée du logiciel Audio_Arcade, du SDK, du bot, de leurs ressources ou du format .aarcade pourra donner lieu à des poursuites judiciaires pour atteinte au droit d’auteur, contrefaçon et exploitation illégale. L’auteur se réserve également le droit de retirer l’accès au SDK, au bot ou à l’écosystème Audio_Arcade en cas d’abus.
 
-Pour toute demande d’autorisation ou question juridique, veuillez contacter : audio.arcade.app@gmail.com
+7. Contact
+Pour toute demande d’autorisation, d’exploitation spécifique ou de clarification juridique :
 
----
+📧 audio.arcade.app@gmail.com
 
-Propriété intellectuelle  
+8. Droits de création et preuves
+La première version du logiciel Audio_Arcade a été créée le 05/05/2024.
 
-L’ensemble des droits sur le logiciel Audio_Arcade, son code source, ses éléments visuels, son design, ainsi que sa marque, appartient exclusivement à La_TNT. Toute copie, modification ou exploitation non autorisée est interdite et pourra faire l’objet de poursuites.
+Des preuves de création, incluant captures d’écran, fichiers originaux, historiques de développement et éléments techniques, sont conservées et pourront être produites en cas de litige.
 
----​
-En utilisant ce logiciel, vous acceptez les termes de cette lice
+Voir la page Preuves de création.
+
+💡 En utilisant ce logiciel, le SDK, le bot et/ou en ouvrant un fichier .aarcade, vous reconnaissez avoir pris connaissance de cette licence et en accepter l’intégralité des termes.
