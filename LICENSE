@@ -1,7 +1,7 @@
 Licence d’utilisation – Audio_Arcade
 Copyright © 2024–2027 Audio_Arcade. Tous droits réservés.
 
-Dernière mise à jour : 01/01/2027
+Dernière mise à jour : 02/01/2027
 
 Périmètre : la présente licence couvre le logiciel Audio_Arcade, le SDK Audio_Arcade (Arcade Share), le bot Discord Audio_Arcade Modération et le format de fichier .aarcade (ensemble, les « Produits »). Dans la présente licence, « l’auteur » désigne Dimitri De Bruin (La_TNT), développeur indépendant.
 
@@ -50,6 +50,10 @@ Tout salon créé au moyen du SDK Audio_Arcade (Arcade Share), y compris depuis 
 Aucun droit de propriété sur ces salons ou sur leur structure n’est transféré au développeur ou à l’utilisateur qui les a créés.
 
 Dimitri De Bruin (La_TNT) se réserve le droit de modifier, suspendre ou supprimer à tout moment, sans préavis ni indemnité, tout salon créé via le SDK, notamment en cas d’usage inapproprié, abusif, illégal, contraire à la présente licence ou portant atteinte à l’écosystème Audio_Arcade. L’auteur décline toute responsabilité quant à la perte de données ou de contenus résultant d’une telle suppression.
+
+L’auteur peut également modifier sans préavis les salons et leurs fichiers lorsqu’une mise à jour nécessite de changer les informations qu’ils contiennent.
+
+Lorsqu’un utilisateur supprime lui-même un salon après avoir confirmé la suppression, celle-ci est effectuée à sa demande et sous sa responsabilité, y compris en cas d’erreur sur le salon choisi. L’auteur n’est pas tenu de restaurer le salon ni son contenu.
 
 4. Clause de non-responsabilité
 Le logiciel Audio_Arcade, le SDK, le bot et les fichiers .aarcade sont fournis « en l’état », sans aucune garantie, expresse ou implicite.
